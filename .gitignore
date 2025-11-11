@@ -1,0 +1,89 @@
+# Python / Django
+.env
+.env.local
+!.env.example
+
+# OSX
+#
+/HidralpressMobile/.DS_Store
+
+# Xcode
+#
+/HidralpressMobile/build/
+/HidralpressMobile/*.pbxuser
+!default.pbxuser
+/HidralpressMobile/*.mode1v3
+!default.mode1v3
+/HidralpressMobile/*.mode2v3
+!default.mode2v3
+/HidralpressMobile/*.perspectivev3
+!default.perspectivev3
+/HidralpressMobile/xcuserdata
+*.xccheckout
+*.moved-aside
+/HidralpressMobile/DerivedData
+*.hmap
+/HidralpressMobile/*.ipa
+*.xcuserstate
+**/.xcode.env.local
+
+# Android/IntelliJ
+#
+/HidralpressMobile/build/
+.idea
+/HidralpressMobile/.gradle
+/HidralpressMobile/local.properties
+*.iml
+*.hprof
+/HidralpressMobile/.cxx/
+*.keystore
+!/HidralpressMobile/debug.keystore
+
+# node.js
+#
+/HidralpressMobile/node_modules/
+/HidralpressMobile/ios/
+/HidralpressMobile/android/
+/HidralpressMobile/.idea/
+/HidralpressMobile/.bundle/
+/HidralpressMobile/npm-debug.log
+/HidralpressMobile/yarn-error.log
+
+# fastlane
+#
+# It is recommended to not store the screenshots in the git repo. Instead, use fastlane to re-generate the
+# screenshots whenever they are needed.
+# For more information about the recommended setup visit:
+# https://docs.fastlane.tools/best-practices/source-control/
+
+**/fastlane/report.xml
+**/fastlane/Preview.html
+**/fastlane/screenshots
+**/fastlane/test_output
+
+# Bundle artifact
+*.jsbundle
+
+# Ruby / CocoaPods
+**/Pods/
+/vendor/bundle/
+
+# Temporary files created by Metro to check the health of the file watcher
+.metro-health-check*
+
+# testing
+/coverage
+
+# Yarn
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+
+hidralpress_backend/.env
+hidralpress_backend/.venv
+hidralpress_backend/static/
+hidralpress_backend/db.sqlite3
